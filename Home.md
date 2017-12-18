@@ -1,0 +1,1 @@
+Testing Apple's muti peer connectivity framework. Identify its feasible to support Inter-Apple product communication without user prompt for each user addition.
